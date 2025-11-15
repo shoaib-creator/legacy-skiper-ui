@@ -6,7 +6,7 @@ export const siteConfig = {
   description:
     "Components crafted for Modern Websites | Bringing minimalism to the future Reusable components for unstoppable developers ",
   links: {
-    twitter: "https://x.com/skiperUi",
+    twitter: "https://x.com/Gur__vi",
     github: "https://github.com/gurvinder_singh02",
   },
   keywords: [

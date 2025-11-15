@@ -1,9 +1,10 @@
+import Link from "next/link"
 import { IceCream } from "lucide-react"
 
 import { cn } from "@/lib/utils"
-import skiperSeoOg from "@/components/landing/assets/skiper-seo-og.png"
 import manifestBottomLeft from "@/components/landing/assets/manifest-library.png"
 import runeHero from "@/components/landing/assets/rune-hero.png"
+import skiperSeoOg from "@/components/landing/assets/skiper-seo-og.png"
 import {
   MinimalCard,
   MinimalCardDescription,
@@ -12,11 +13,9 @@ import {
 } from "@/registry/default/ui/minimal-card"
 
 import { Badge } from "../ui/badge"
-import Link from "next/link"
 
 export function TemplateGrid() {
   return (
-
     <div className="relative rounded-[24px] border border-black/5 dark:border-white/20 bg-neutral-800/5 dark:bg-white/10 p-2 shadow-sm ">
       <Badge
         variant="outline"
@@ -28,10 +27,7 @@ export function TemplateGrid() {
       <div className=" dark  flex flex-col justify-center mt-5  space-y-4 rounded-[34px]   p-3 pt-12">
         <div className="relative grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 ">
           {TEMPLATES_GRID.map((card) => (
-            <Link
-              key={card.slug}
-              href={card.slug}
-            >
+            <Link key={card.slug} href={card.slug}>
               <MinimalCard className=" relative  p-2 no-underline shadow-sm transition-colors  dark:bg-neutral-800/90 dark:hover:bg-neutral-800/80">
                 <div
                   className={cn(
@@ -91,7 +87,7 @@ export const TEMPLATES_GRID = [
     gradient: "bg-gradient-to-b from-white/10 to-[#FF9150] via-[#FFD0B7]/30",
     slug: "LandingPage",
     description:
-    "Modern landing page template featuring Framer Motion animations, custom navigation components, and responsive design optimized for conversions.",
+      "Modern landing page template featuring Framer Motion animations, custom navigation components, and responsive design optimized for conversions.",
     features: [
       {
         name: "Animation",
@@ -107,48 +103,28 @@ export const TEMPLATES_GRID = [
     type: "template",
     stack: ["nextjs", "tailwind"],
     images: [runeHero],
-    
+
     gif: "https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTFjaG1wM3o0ZzBlbXA2Z2Ywc243d2ttdGZpZXVpbXdmYjJreHp5ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sZ7wUinnbIQYlucMXv/giphy.gif",
   },
-  
+
   {
-    name: "Manifest",
-    slug: "Manifest",
+    name: "Skiper UI Pro",
+    slug: "Skiper UI Pro",
     meta: "fullstack",
-    liveUrl: "#",
-    videoUrl: "",
+    new: true,
+    liveUrl: "https://skiper-ui.com/",
+    videoUrl: "https://cdn.skiper-ui.com/showreel/skiper-ui-showreel.mp4",
     gradient: "bg-gradient-to-b from-white/10 to-green-400 via-green-50",
-    new: false,
     description:
-      "Vector embedding solution for building Perplexity-style AI applications with RAG retrieval, real-time source citations, and pgvector search functionality.",
-    features: [
-      {
-        name: "Vector embeddings",
-        description:
-          "Efficient storage and retrieval of vector embeddings using supabase vector",
-        icon: "ai",
-      },
-      {
-        name: "RAG retrieval",
-        description:
-          "Perplexity style AI RAG retrieval with sources streamed and cited.",
-        icon: "chat",
-      },
-      {
-        name: "Supabase",
-        description: "Robust database management with Supabase.",
-        icon: "supabase",
-      },
-    ],
+      "Un-common Components for shadcn/ui From scroll effects to interactive animations, enhance your Next.js projects with our unique component library. ",
     type: "template",
     stack: ["nextjs", "tailwind", "supabase", "openai"],
     images: [manifestBottomLeft],
-    gif: "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWVwNXVkdXM3aWM4NXM2a2s2czFhd283NHdrbWFsdm43bGdsMXp4MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SM08k77xWhQtQDDluI/giphy.gif",
+    gif: "https://skiper-ui.com/og.png",
   },
   {
     name: "Dev Portfolio",
     slug: "Portfolio",
-    new: true,
     videoUrl: "https://d2glbkh3xawr9t.cloudfront.net/dev.gxiri.mov ",
     liveUrl: "https://dev.gxuri.in/",
     meta: "fullstack",

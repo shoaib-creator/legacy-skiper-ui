@@ -217,7 +217,7 @@ export default function IndexPage() {
             <p className="mt-20 text-center text-white">
               Bringing simplicity to the future
             </p>
-            <Announcement />
+            <div className="h-20" ></div>
             <h1 className=" stroked-text absolute inset-x-0   mt-[120px] text-center text-[100px] font-semibold text-[#ff4017] sm:mt-[30px] sm:text-[190px] ">
               skiper/ui
             </h1>
